@@ -40,6 +40,7 @@ To indicate diverging track, in case of more than 1 block free, an additional ye
 The announcement signals, as its name, announces what the next main signal is in case of low visibility.
 
 | Announcement aspect | Main aspect |
+| :-: | :-: |
 | Steady green | Green |
 | Flashing green | Red; Red and Yellow |
 | Steady yellow | Yellow |
