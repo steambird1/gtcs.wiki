@@ -11,15 +11,16 @@ To get started, you need either
 
 ## Client Keyboard
 
-- Use arrows to control thrust.
+- Use arrows to control thrust (arrow up = accelerate; arrow down = deflect).
 - Key `9`: Suppress GTCS.
 - Key `8`: Dismiss shunting order.
 - Key `7`: Recall shunting order.
 - Key `6`: Query current location.
 - Key `5`: Suppress emergency brakes.
 - Key `4`: Update location (the same as `at` command).
-- Key `,`: Input `_`.
+- Key `,`: Input `_` (for signal names).
 - Key `.`: Discard changes.
 - Key `/`: Confirm changes.
+- Key `G`: Start AFB, the automation system.
 
 To input uppercased letters use Shift + letters.
